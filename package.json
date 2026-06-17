@@ -1,0 +1,35 @@
+{
+  "name": "nexus-3d",
+  "version": "1.0.0",
+  "description": "Breathtaking 3D immersive website with React, Three.js, and Next.js",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@react-three/drei": "^9.88.0",
+    "@react-three/fiber": "^8.15.0",
+    "@react-three/postprocessing": "^2.16.2",
+    "critters": "^0.0.23",
+    "framer-motion": "^10.16.16",
+    "next": "^14.1.0",
+    "postprocessing": "^6.39.1",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "three": "^0.160.0",
+    "zustand": "^4.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/react": "^18.2.46",
+    "autoprefixer": "^10.5.0",
+    "eslint": "^8.56.0",
+    "eslint-config-next": "^14.1.0",
+    "postcss": "^8.5.15",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.3.3"
+  }
+}
